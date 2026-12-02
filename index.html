@@ -359,6 +359,34 @@
       removeWarnPledge: a => `ഈ അംഗത്തിന്റെ വാഗ്ദാനം ${a} ഇല്ലാതാകും.`,
       loginsUsedHour: (n, m) => `ഈ ഉപകരണത്തിൽ കഴിഞ്ഞ 1 മണിക്കൂറിൽ ഉണ്ടാക്കിയത്: ${n} / ${m} (Firebase പരിധി മണിക്കൂറിൽ 100).`,
       loginsWaitHour: "ഈ മണിക്കൂറിലെ പരിധി എത്തി. ഒരു മണിക്കൂർ കഴിഞ്ഞ് (അല്ലെങ്കിൽ മറ്റൊരു നെറ്റ്‌വർക്കിൽ) വീണ്ടും ശ്രമിക്കുക.",
+      colClosedMsg: "കളക്ഷൻ അവസാനിച്ചു – ക്ലോസ്ഡ്. ഇതിലേക്ക് പുതിയ വാഗ്ദാനം ചേർക്കാൻ കഴിയില്ല; എല്ലാ കണക്കുകളും കാണാം.",
+      closeColBtn: "ക്ലോസ് ചെയ്യുക",
+      openColBtn: "ഓപ്പൺ ചെയ്യുക",
+      confirmCloseCol: "ഈ കളക്ഷൻ ക്ലോസ് ചെയ്യണോ?",
+      confirmOpenCol: "ഈ കളക്ഷൻ വീണ്ടും ഓപ്പൺ ചെയ്യണോ?",
+      closeColDesc: "ക്ലോസ് ചെയ്താൽ പുതിയ വാഗ്ദാനം ചേർക്കാനോ വാഗ്ദാനവും ലഭിച്ച തുകയും തിരുത്താനോ ആർക്കും കഴിയില്ല. തുക കൈമാറ്റം തുടരാം.",
+      openColDesc: "ഓപ്പൺ ചെയ്താൽ വീണ്ടും വാഗ്ദാനം ചേർക്കാനും തിരുത്താനും കഴിയും.",
+      closedPill: "ക്ലോസ്ഡ്",
+      openPill: "ഓപ്പൺ",
+      addCashOnlyBtn: "തുക ചേർക്കുക",
+      addCashSendBtn: "തുക ചേർത്ത് അഡ്മിന് അയക്കുക",
+      willRecordOnlyMine: "ഇത് ലീഡറുടെ കയ്യിൽ ഉള്ളതായി രേഖപ്പെടുത്തും; അഡ്മിന് അയക്കില്ല.",
+      willRecordAndSend: "ഇത് ലീഡറുടെ കയ്യിൽ രേഖപ്പെടുത്തി അഡ്മിന് അയക്കും.",
+      myCashTitle: "എന്റെ കയ്യിലുള്ള പണം",
+      myCashSub: "അഡ്മിന് ഇനിയും അയക്കാത്ത തുകകൾ.",
+      sendAllBtn: "മുഴുവനും അഡ്മിന് അയക്കുക",
+      confirmSendAll: "കയ്യിലുള്ള മുഴുവൻ പണവും അഡ്മിന് അയക്കണോ?",
+      sentPendingPill: "അഡ്മിന് അയച്ചു · സ്വീകരിച്ചിട്ടില്ല",
+      recallBtn: "തിരിച്ചെടുക്കുക",
+      confirmRecall: "അയച്ചത് തിരിച്ചെടുക്കണോ? (അഡ്മിൻ സ്വീകരിച്ചിട്ടില്ലെങ്കിൽ മാത്രം)",
+      returnToLeaderBtn: "ലീഡർക്ക് തിരിച്ച് അയക്കുക",
+      confirmReturn: "ഇത് ലീഡറുടെ കയ്യിലേക്ക് തിരിച്ച് അയക്കണോ?",
+      sentAtLine: "അയച്ചത്: ",
+      noCashInHand: "കയ്യിൽ പണം ഇല്ല.",
+      colClosedEditNote: "ക്ലോസ് ചെയ്ത കളക്ഷനിൽ വാഗ്ദാനവും ലഭിച്ച തുകയും തിരുത്താൻ കഴിയില്ല. തിരുത്താൻ കളക്ഷൻ ഓപ്പൺ ചെയ്യുക.",
+      sendTotalLine: "ആകെ",
+      errColClosedNoPledge: "ഈ കളക്ഷൻ ക്ലോസ് ചെയ്തതാണ്; വാഗ്ദാനം ചേർക്കാൻ കഴിയില്ല.",
+      sentOkFlash: "അഡ്മിന് അയച്ചു.",
       batchMembersCount: (b, n) => `ബാച്ച് ${b} മെമ്പർമാർ (${n})`,
       noMembersYet: "ഇതുവരെ മെമ്പർമാരെ ചേർത്തിട്ടില്ല.",
       batchesInfoTitle: "ബാച്ചുകളുടെ വിവരങ്ങൾ",
@@ -746,6 +774,34 @@
       removeWarnPledge: a => `This member's pledge of ${a} will be erased.`,
       loginsUsedHour: (n, m) => `Created on this device in the last hour: ${n} / ${m} (Firebase limit is 100 per hour).`,
       loginsWaitHour: "Hourly limit reached. Try again after an hour (or from another network).",
+      colClosedMsg: "Collection closed. New pledges cannot be added; all figures remain visible.",
+      closeColBtn: "Close",
+      openColBtn: "Open",
+      confirmCloseCol: "Close this collection?",
+      confirmOpenCol: "Re-open this collection?",
+      closeColDesc: "Once closed, nobody can add pledges or edit pledge/received amounts. Cash handover can continue.",
+      openColDesc: "Once open, pledges can be added and amounts edited again.",
+      closedPill: "Closed",
+      openPill: "Open",
+      addCashOnlyBtn: "Add Cash",
+      addCashSendBtn: "Add Cash & Send to Admin",
+      willRecordOnlyMine: "This will be recorded as with the leader; not sent to admin.",
+      willRecordAndSend: "This will be recorded with the leader and sent to admin.",
+      myCashTitle: "Cash in my hand",
+      myCashSub: "Amounts not yet sent to admin.",
+      sendAllBtn: "Send All to Admin",
+      confirmSendAll: "Send all cash in hand to admin?",
+      sentPendingPill: "Sent to admin · not yet received",
+      recallBtn: "Take back",
+      confirmRecall: "Take back what was sent? (only if admin has not received it)",
+      returnToLeaderBtn: "Return to Leader",
+      confirmReturn: "Return this to the leader's hand?",
+      sentAtLine: "Sent: ",
+      noCashInHand: "No cash in hand.",
+      colClosedEditNote: "Pledge and received amounts cannot be edited in a closed collection. Re-open it to edit.",
+      sendTotalLine: "Total",
+      errColClosedNoPledge: "This collection is closed; pledges cannot be added.",
+      sentOkFlash: "Sent to admin.",
       batchMembersCount: (b, n) => `Batch ${b} Members (${n})`,
       noMembersYet: "No members added yet.",
       batchesInfoTitle: "Batches Overview",
@@ -1133,6 +1189,34 @@
       removeWarnPledge: a => `ಈ ಸದಸ್ಯರ ವಾಗ್ದಾನ ${a} ಅಳಿಸಲ್ಪಡುತ್ತದೆ.`,
       loginsUsedHour: (n, m) => `ಈ ಸಾಧನದಲ್ಲಿ ಕಳೆದ 1 ಗಂಟೆಯಲ್ಲಿ ರಚಿಸಿದ್ದು: ${n} / ${m} (Firebase ಮಿತಿ ಗಂಟೆಗೆ 100).`,
       loginsWaitHour: "ಈ ಗಂಟೆಯ ಮಿತಿ ತಲುಪಿದೆ. ಒಂದು ಗಂಟೆಯ ನಂತರ (ಅಥವಾ ಬೇರೆ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿ) ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+      colClosedMsg: "ಸಂಗ್ರಹ ಮುಕ್ತಾಯವಾಗಿದೆ – ಮುಚ್ಚಲಾಗಿದೆ. ಹೊಸ ವಾಗ್ದಾನ ಸೇರಿಸಲಾಗುವುದಿಲ್ಲ; ಎಲ್ಲಾ ಲೆಕ್ಕಗಳನ್ನು ನೋಡಬಹುದು.",
+      closeColBtn: "ಮುಚ್ಚಿ",
+      openColBtn: "ತೆರೆಯಿರಿ",
+      confirmCloseCol: "ಈ ಸಂಗ್ರಹವನ್ನು ಮುಚ್ಚಬೇಕೇ?",
+      confirmOpenCol: "ಈ ಸಂಗ್ರಹವನ್ನು ಮತ್ತೆ ತೆರೆಯಬೇಕೇ?",
+      closeColDesc: "ಮುಚ್ಚಿದ ನಂತರ ಯಾರೂ ವಾಗ್ದಾನ ಸೇರಿಸಲು ಅಥವಾ ವಾಗ್ದಾನ/ಸ್ವೀಕೃತ ಮೊತ್ತ ಬದಲಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಹಣ ಹಸ್ತಾಂತರ ಮುಂದುವರಿಯಬಹುದು.",
+      openColDesc: "ತೆರೆದರೆ ಮತ್ತೆ ವಾಗ್ದಾನ ಸೇರಿಸಲು ಮತ್ತು ಬದಲಿಸಲು ಸಾಧ್ಯ.",
+      closedPill: "ಮುಚ್ಚಲಾಗಿದೆ",
+      openPill: "ತೆರೆದಿದೆ",
+      addCashOnlyBtn: "ಹಣ ಸೇರಿಸಿ",
+      addCashSendBtn: "ಹಣ ಸೇರಿಸಿ ಅಡ್ಮಿನ್‌ಗೆ ಕಳುಹಿಸಿ",
+      willRecordOnlyMine: "ಇದನ್ನು ಲೀಡರ್ ಬಳಿ ಇದೆ ಎಂದು ದಾಖಲಿಸಲಾಗುತ್ತದೆ; ಅಡ್ಮಿನ್‌ಗೆ ಕಳುಹಿಸುವುದಿಲ್ಲ.",
+      willRecordAndSend: "ಇದನ್ನು ಲೀಡರ್ ಬಳಿ ದಾಖಲಿಸಿ ಅಡ್ಮಿನ್‌ಗೆ ಕಳುಹಿಸಲಾಗುತ್ತದೆ.",
+      myCashTitle: "ನನ್ನ ಬಳಿ ಇರುವ ಹಣ",
+      myCashSub: "ಇನ್ನೂ ಅಡ್ಮಿನ್‌ಗೆ ಕಳುಹಿಸದ ಮೊತ್ತಗಳು.",
+      sendAllBtn: "ಎಲ್ಲವನ್ನೂ ಅಡ್ಮಿನ್‌ಗೆ ಕಳುಹಿಸಿ",
+      confirmSendAll: "ಬಳಿ ಇರುವ ಎಲ್ಲಾ ಹಣವನ್ನು ಅಡ್ಮಿನ್‌ಗೆ ಕಳುಹಿಸಬೇಕೇ?",
+      sentPendingPill: "ಅಡ್ಮಿನ್‌ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ · ಇನ್ನೂ ಸ್ವೀಕರಿಸಿಲ್ಲ",
+      recallBtn: "ಹಿಂತೆಗೆದುಕೊಳ್ಳಿ",
+      confirmRecall: "ಕಳುಹಿಸಿದ್ದನ್ನು ಹಿಂತೆಗೆದುಕೊಳ್ಳಬೇಕೇ? (ಅಡ್ಮಿನ್ ಸ್ವೀಕರಿಸದಿದ್ದರೆ ಮಾತ್ರ)",
+      returnToLeaderBtn: "ಲೀಡರ್‌ಗೆ ಹಿಂತಿರುಗಿಸಿ",
+      confirmReturn: "ಇದನ್ನು ಲೀಡರ್ ಬಳಿಗೆ ಹಿಂತಿರುಗಿಸಬೇಕೇ?",
+      sentAtLine: "ಕಳುಹಿಸಿದ್ದು: ",
+      noCashInHand: "ಬಳಿ ಹಣ ಇಲ್ಲ.",
+      colClosedEditNote: "ಮುಚ್ಚಿದ ಸಂಗ್ರಹದಲ್ಲಿ ವಾಗ್ದಾನ ಮತ್ತು ಸ್ವೀಕೃತ ಮೊತ್ತ ಬದಲಿಸಲಾಗುವುದಿಲ್ಲ. ಬದಲಿಸಲು ಸಂಗ್ರಹವನ್ನು ತೆರೆಯಿರಿ.",
+      sendTotalLine: "ಒಟ್ಟು",
+      errColClosedNoPledge: "ಈ ಸಂಗ್ರಹ ಮುಚ್ಚಲಾಗಿದೆ; ವಾಗ್ದಾನ ಸೇರಿಸಲಾಗುವುದಿಲ್ಲ.",
+      sentOkFlash: "ಅಡ್ಮಿನ್‌ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ.",
       batchMembersCount: (b, n) => `ಬ್ಯಾಚ್ ${b} ಸದಸ್ಯರು (${n})`,
       noMembersYet: "ಇನ್ನೂ ಸದಸ್ಯರನ್ನು ಸೇರಿಸಲಾಗಿಲ್ಲ.",
       batchesInfoTitle: "ಬ್ಯಾಚ್‌ಗಳ ವಿವರಗಳು",
@@ -1474,6 +1558,7 @@
       view.role = prof.role === "admin" ? "owner" : prof.role; view.user = prof.id || null; view.err = "";
       view.mustChange = !!prof.mustChange;
       view.oSec = "dash"; view.lSec = "total"; view.mSec = "me";
+      view.col = null;   // ensureCol() then picks the newest OPEN collection
       authReady = true; cloudError = false;
       render();
       if (view.role !== "owner" && view.role !== "leader") refreshReqs();
@@ -1576,7 +1661,7 @@
   const visCols = () => (db.collections || []).filter(c => view.role === "owner" || !c.hidden);
   const ensureCol = () => {
     const v = visCols();
-    if (!v.some(c => c.id === view.col)) view.col = v.length ? v[v.length - 1].id : null;
+    if (!v.some(c => c.id === view.col)) { const op = v.filter(c => !c.closed), pool = op.length ? op : v; view.col = pool.length ? pool[pool.length - 1].id : null; }
   };
   const colName = () => {
     const c = (db.collections || []).find(x => x.id === view.col);
@@ -1670,6 +1755,11 @@
   const NOCOL = () => h("div", { class: "card" }, h("div", { class: "mut" }, t("noCol")));
 
   function collTabs(label) {
+    const base = collTabsBase(label);
+    if (!colClosed()) return base;
+    return h("div", { style: "display:contents" }, base, h("div", { class: "card", style: "background:var(--warnbg);border-color:var(--warn)" }, h("b", null, "🔒 " + t("colClosedMsg"))));
+  }
+  function collTabsBase(label) {
     const v = visCols();
     if (v.length <= 1 && view.role !== "owner") {
       return v.length === 1
@@ -1692,7 +1782,7 @@
               view.openB = null; view.confirm = null; view.q = ""; view.ledit = null; render();
             }
           }
-        }, c.name + (c.hidden ? t("hiddenTag") : ""))
+        }, (c.closed ? "🔒 " : "") + c.name + (c.hidden ? t("hiddenTag") : ""))
       ))
     );
   }
@@ -1704,7 +1794,10 @@
     const lName = mInfo ? mInfo.name : ld.username;
     return t("leaderLabel") + lName;
   };
-  const heldOf = f => (db.entries || []).filter(e => e.status === "held" && e.colId === view.col && f(e)).reduce((a, e) => a + e.amount, 0);
+  // entry status: "mine" = with the leader (not sent), "held" = sent to admin / awaiting receipt, "confirmed" = received by admin
+  const isHeldSt = e => e.status === "held" || e.status === "mine";
+  const colClosed = id => { const c = (db.collections || []).find(x => x.id === (id || view.col)); return !!(c && c.closed); };
+  const heldOf = f => (db.entries || []).filter(e => isHeldSt(e) && e.colId === view.col && f(e)).reduce((a, e) => a + e.amount, 0);
   const heldD = id => heldOf(e => e.donorId === id);
   const heldB = b => heldOf(e => e.batch === b);
 
@@ -2032,7 +2125,7 @@
     } 
     else if (view.mSec === "grand") {
       const go = sumO(db.donors), gr = sumR(db.donors);
-      const totalHeld = (db.entries || []).filter(e => e.status === "held" && e.colId === view.col).reduce((a, e) => a + e.amount, 0);
+      const totalHeld = (db.entries || []).filter(e => isHeldSt(e) && e.colId === view.col).reduce((a, e) => a + e.amount, 0);
       const totalMembersCount = db.donors.length;
       const totalCooperated = db.donors.filter(z => O(z) > 0).length;
       const overallPct = totalMembersCount > 0 ? Math.round((totalCooperated / totalMembersCount) * 100) : 0;
@@ -2081,6 +2174,7 @@
   }
 
   function selfPledgeCard(d) {
+    if (colClosed()) return h("div", { class: "card" }, h("h2", null, t("selfPledgeTitle")), h("div", { class: "mut" }, "🔒 " + t("errColClosedNoPledge")));
     const amt = h("input", { id: "sp_amt", type: "number", inputmode: "numeric", min: 1, placeholder: t("pledgeAmtPh") });
     const errEl = h("div", { class: "err", role: "alert", style: "display:none" });
     const btn = h("button", {
@@ -2110,6 +2204,7 @@
                 try { await reloadFromCloud(); } catch (e) {}
                 const dn = db.donors.find(x => x.id === d.id);
                 if (!dn || !db.collections.some(c => c.id === colId)) { view.flash = t("reqInvalid"); return false; }
+                if (colClosed(colId)) { view.flash = t("errColClosedNoPledge"); return false; }
                 const prev = view.col; view.col = colId;
                 try {
                   db.pledgeLogs = db.pledgeLogs || [];
@@ -2153,6 +2248,7 @@
               title: t("reqAcceptTitle"), lines: ln, needPw: false,
               run: async () => {
                 const dn = db.donors.find(x => x.id === r.donorId), amt = Number(r.amount);
+                if (colClosed(r.colId)) { view.flash = t("errColClosedNoPledge"); return false; }
                 if (!dn || !db.collections.some(c => c.id === r.colId) || !validAmt(amt)) {
                   try { await deleteDoc(reqRef(r.id)); } catch (e) {}
                   view.flash = t("reqInvalid"); return false;
@@ -2309,6 +2405,7 @@
     f.batch = h("select", { id: "eb" }, ...(lead ? [LB] : db.batches).map(b => { const o = h("option", { value: b }, t("batch") + " " + b); if (b === Number(e.batch)) o.selected = true; return o; }));
     f.offer = h("input", { id: "eo", type: "number", inputmode: "numeric", min: 0, value: e.offer });
     f.rec = h("input", { id: "er", type: "number", inputmode: "numeric", min: 0, value: e.received });
+    if (colClosed()) { f.offer.disabled = true; f.rec.disabled = true; }
     const L = (i, t, c) => h("label", { for: i }, t, c);
 
     return h("form", {
@@ -2334,6 +2431,7 @@
             render(); return;
           }
           if ((!old || old.mobile !== rec.mobile) && !goodMobile(rec.mobile)) { view.editErr = t("errMobileFmt"); render(); return; }
+          if (colClosed()) { rec.offer = old ? O(old) : 0; rec.received = old ? R(old) : 0; }
           if (!Number.isInteger(rec.offer) || !Number.isInteger(rec.received) || rec.offer < 0 || rec.received < 0 || rec.offer > 10000000 || rec.received > 10000000) { view.editErr = t("errAmtInvalid"); render(); return; }
           { const need = rec.received + (old ? heldD(old.id) : 0); if (rec.offer < need) { view.editErr = t("errOfferLow", fmt(need)); render(); return; } }
           if (db.donors.some(x => x.batch === rec.batch && x.mobile === rec.mobile && x.id !== e.id)) { view.editErr = t("errDupMobileBatch"); render(); return; }
@@ -2418,7 +2516,7 @@
     const d = db.donors.find(x => x.id === en.donorId);
     return h("div", { class: "ent" },
       h("div", { style: "min-width:0" }, h("div", { class: "num" }, (d ? d.name : t("removedTag")) + " · " + fmt(en.amount)), h("div", { class: "mut" }, en.at + (en.note ? " · " + en.note : ""))),
-      h("div", { class: "row" }, en.status === "held" ? h("span", { class: "pill am" }, t("withLeader")) : h("span", { class: "pill ok" }, t("handedToAdmin")), actions)
+      h("div", { class: "row" }, en.status === "mine" ? h("span", { class: "pill am" }, t("withLeader")) : en.status === "held" ? h("span", { class: "pill", style: "background:#e8eefc;color:#1a3d8f" }, t("sentPendingPill")) : h("span", { class: "pill ok" }, t("handedToAdmin")), actions)
     );
   }
 
@@ -2428,7 +2526,7 @@
     if (!l) { kick(t("errNoProfile")); return [langBar(), h("div", { class: "card" }, h("p", { class: "mut" }, t("loading")))]; }
     const b = l.batch, bl = db.donors.filter(x => x.batch === b), bo = sumO(bl), br = sumR(bl), bh = heldB(b);
     const go = sumO(db.donors), gr = sumR(db.donors);
-    const totalHeldAll = (db.entries || []).filter(e => e.status === "held" && e.colId === view.col).reduce((a, e) => a + e.amount, 0);
+    const totalHeldAll = (db.entries || []).filter(e => isHeldSt(e) && e.colId === view.col).reduce((a, e) => a + e.amount, 0);
 
     const top = h("div", { class: "top" },
       h("div", null, h("div", { class: "mut" }, t("batchLeader") + " · " + l.username), h("h1", null, t("batch") + " " + b)),
@@ -2490,31 +2588,7 @@
         h("form", {
           class: "card",
           on: {
-            submit: ev => {
-              ev.preventDefault();
-              const a = Number(amt.value);
-              if (!sel.value || !validAmt(a)) { view.cashErr = t("errCashInput"); render(); return; }
-              view.cashErr = "";
-              const d = db.donors.find(x => x.id === sel.value);
-              const curOffer = O(d);
-              const nextOffer = Math.max(curOffer, R(d) + heldD(d.id) + a);
-              const opId = newId("x");
-              ask({
-                title: t("confirmAddCash"),
-                lines: [
-                  d.name + " → " + fmt(a) + (note.value ? " · " + note.value : ""),
-                  nextOffer > curOffer ? t("willRecordWithLeaderAndOffer", fmt(curOffer), fmt(nextOffer)) : t("willRecordWithLeader")
-                ],
-                needPw: false, retry: true,
-                run: () => {
-                  const dd = db.donors.find(x => x.id === d.id);
-                  if (!dd || db.entries.some(x => x.id === opId)) return;
-                  const cur = O(dd), nx = Math.max(cur, R(dd) + heldD(dd.id) + a);
-                  setC(dd, nx, R(dd));
-                  db.entries.push({ id: opId, colId: view.col, batch: b, donorId: dd.id, amount: a, at: nowStamp(), note: note.value.trim(), status: "held", offerAdded: nx - cur });
-                }
-              });
-            }
+            submit: ev => { ev.preventDefault(); addCash(false); }
           }
         },
           h("h2", null, t("addReceivedCashTitle")),
@@ -2522,10 +2596,55 @@
           h("label", { for: "ca" }, t("amountLabel"), amt),
           h("label", { for: "cn" }, t("noteLabel"), note),
           view.cashErr && h("div", { class: "err", role: "alert" }, view.cashErr),
-          h("button", { type: "submit" }, t("addCashBtn"))
+          h("button", { type: "button", on: { click: () => addCash(false) } }, t("addCashOnlyBtn")),
+          h("button", { type: "button", style: "background:var(--ok);border-color:var(--ok);color:#fff", on: { click: () => addCash(true) } }, t("addCashSendBtn"))
         )
       );
+      function addCash(send) {
+              const a = Number(amt.value);
+              if (!sel.value || !validAmt(a)) { view.cashErr = t("errCashInput"); render(); return; }
+              view.cashErr = "";
+              const d = db.donors.find(x => x.id === sel.value);
+              const curOffer = O(d);
+              const nextOffer = Math.max(curOffer, R(d) + heldD(d.id) + a);
+              const opId = newId("x"), sid = newId("s");
+              ask({
+                title: t("confirmAddCash"),
+                lines: [
+                  d.name + " → " + fmt(a) + (note.value ? " · " + note.value : ""),
+                  send ? t("willRecordAndSend") : t("willRecordOnlyMine"),
+                  ...(nextOffer > curOffer ? [t("willRecordWithLeaderAndOffer", fmt(curOffer), fmt(nextOffer))] : [])
+                ],
+                needPw: false, retry: true,
+                run: () => {
+                  const dd = db.donors.find(x => x.id === d.id);
+                  if (!dd || db.entries.some(x => x.id === opId)) return;
+                  const cur = O(dd), nx = Math.max(cur, R(dd) + heldD(dd.id) + a);
+                  setC(dd, nx, R(dd));
+                  const en = { id: opId, colId: view.col, batch: b, donorId: dd.id, amount: a, at: nowStamp(), note: note.value.trim(), status: send ? "held" : "mine", offerAdded: nx - cur };
+                  if (send) { en.sentAt = nowStamp(); en.sendId = sid; }
+                  db.entries.push(en);
+                }
+              });
+      }
 
+      // cash in my hand: send everything to admin in one go
+      {
+        const mineE = db.entries.filter(x => x.batch === b && x.colId === view.col && x.status === "mine");
+        const mineT = sum(mineE, "amount"), sid2 = newId("s");
+        out.push(h("div", { class: "card" }, h("h2", null, t("myCashTitle") + " · " + fmt(mineT)), h("p", { class: "sub" }, t("myCashSub")),
+          mineE.length ? mineE.map(en => entryRow(en, null)) : h("div", { class: "mut" }, t("noCashInHand")),
+          mineE.length ? h("button", { style: "background:var(--ok);border-color:var(--ok);color:#fff", on: { click: () => ask({
+            title: t("confirmSendAll"), lines: [t("sendTotalLine") + ": " + fmt(mineT) + " (" + mineE.length + ")"], needPw: false, retry: true,
+            run: () => {
+              const at = nowStamp();
+              (db.entries || []).forEach(x => { if (x.batch === b && x.colId === view.col && x.status === "mine") { x.status = "held"; x.sentAt = at; x.sendId = sid2; } });
+            }
+          }) } }, t("sendAllBtn")) : null));
+      }
+
+      if (colClosed()) out.push(h("div", { class: "card" }, h("h2", null, t("addPledgeTitle")), h("div", { class: "mut" }, "🔒 " + t("errColClosedNoPledge"))));
+      else {
       const psel = h("select", { id: "pm" }, h("option", { value: "" }, t("selectMemberOpt")), ...bl.map(d => h("option", { value: d.id }, d.name + " · " + d.mobile)));
       const pamt = h("input", { id: "pa_l", type: "number", inputmode: "numeric", min: 1, placeholder: t("pledgeAmtPh") });
 
@@ -2551,6 +2670,7 @@
                 needPw: false, retry: true,
                 run: () => {
                   db.pledgeLogs = db.pledgeLogs || [];
+                  if (colClosed()) { view.flash = t("errColClosedNoPledge"); return false; }
                   if (db.pledgeLogs.some(x => x.id === opId)) return;
                   const dd = db.donors.find(x => x.id === d.id);
                   if (!dd) return;
@@ -2577,10 +2697,11 @@
           h("button", { type: "submit", style: "background:var(--ok);border-color:var(--ok);color:#fff" }, t("addPledgeBtn"))
         )
       );
+      }
 
       const ents = db.entries.filter(x => x.batch === b && x.colId === view.col).slice().reverse();
       out.push(h("div", { class: "card" }, h("h2", null, t("cashRecordsTitle")),
-        ents.length ? ents.slice(0, 30).map(en => entryRow(en, en.status === "held" && h("button", { class: "dng sm", on: { click: () => ask({ title: t("confirmDelRecord"), lines: [(db.donors.find(x => x.id === en.donorId) || { name: "" }).name + " · " + fmt(en.amount)], needPw: true, run: () => { const dd = db.donors.find(x => x.id === en.donorId); if (dd && en.offerAdded) withCol(en.colId, () => setC(dd, Math.max(0, O(dd) - en.offerAdded), R(dd))); db.entries = db.entries.filter(z => z.id !== en.id); } }) } }, t("removeBtn")))) : h("div", { class: "mut" }, t("noRecordsYet"))));
+        ents.length ? ents.slice(0, 30).map(en => entryRow(en, en.status === "held" ? h("button", { class: "sec sm", on: { click: () => ask({ title: t("confirmRecall"), lines: [(db.donors.find(x => x.id === en.donorId) || { name: "" }).name + " · " + fmt(en.amount)], needPw: true, run: () => { const c = db.entries.find(z => z.id === en.id); if (!c || c.status !== "held") { view.flash = t("reqInvalid"); return false; } c.status = "mine"; delete c.sentAt; delete c.sendId; } }) } }, t("recallBtn")) : (en.status === "mine" && !colClosed(en.colId)) && h("button", { class: "dng sm", on: { click: () => ask({ title: t("confirmDelRecord"), lines: [(db.donors.find(x => x.id === en.donorId) || { name: "" }).name + " · " + fmt(en.amount)], needPw: true, run: () => { const dd = db.donors.find(x => x.id === en.donorId); if (dd && en.offerAdded) withCol(en.colId, () => setC(dd, Math.max(0, O(dd) - en.offerAdded), R(dd))); db.entries = db.entries.filter(z => z.id !== en.id); } }) } }, t("removeBtn")))) : h("div", { class: "mut" }, t("noRecordsYet"))));
       const bPledges = (db.pledgeLogs || []).filter(x => x.batch === b && x.colId === view.col).slice().reverse();
       if (bPledges.length > 0) {
         out.push(h("div", { class: "card" },
@@ -2855,8 +2976,9 @@
       )
     );
     db.collections.forEach(c => card.append(h("div", { class: "batch" },
-      h("div", { class: "row" }, h("b", null, c.name), c.hidden ? h("span", { class: "pill am" }, t("hiddenPill")) : h("span", { class: "pill ok" }, t("visiblePill"))),
+      h("div", { class: "row" }, h("b", null, c.name), h("span", { style: "display:flex;gap:6px;flex-wrap:wrap" }, c.closed ? h("span", { class: "pill am" }, "🔒 " + t("closedPill")) : h("span", { class: "pill ok" }, t("openPill")), c.hidden ? h("span", { class: "pill am" }, t("hiddenPill")) : h("span", { class: "pill ok" }, t("visiblePill")))),
       h("div", { class: "row", style: "justify-content:flex-start" },
+        h("button", { class: "sm", style: c.closed ? "background:var(--ok);border-color:var(--ok);color:#fff" : "", on: { click: () => ask({ title: c.closed ? t("confirmOpenCol") : t("confirmCloseCol"), lines: [c.name, c.closed ? t("openColDesc") : t("closeColDesc")], needPw: true, run: () => { c.closed = !c.closed; db.closedCols = db.closedCols || {}; if (c.closed) db.closedCols[c.id] = true; else delete db.closedCols[c.id]; } }) } }, c.closed ? t("openColBtn") : t("closeColBtn")),
         h("button", { class: "sec sm", on: { click: () => ask({ title: c.hidden ? t("confirmShowCol") : t("confirmHideCol"), lines: [c.name, c.hidden ? t("showColDesc") : t("hideColDesc")], needPw: false, run: () => { c.hidden = !c.hidden; } }) } }, c.hidden ? t("showBtn") : t("hideBtn")),
         h("button", { class: "dng sm", disabled: db.collections.length < 2 ? "true" : null, on: { click: () => ask({ title: t("confirmDelCol"), lines: [c.name, t("delColWarn")], needPw: true, run: () => { db.collections = db.collections.filter(x => x.id !== c.id); db.donors.forEach(d => { if (d.cols) delete d.cols[c.id]; }); db.entries = db.entries.filter(x => x.colId !== c.id); db.gpayEntries = (db.gpayEntries || []).filter(x => x.colId !== c.id); db.pledgeLogs = (db.pledgeLogs || []).filter(x => x.colId !== c.id); } }) } }, t("removeBtn"))
       )
@@ -2922,7 +3044,7 @@
     }));
     const seen = new Set();
     (db.entries || []).forEach(e => {
-      if (!validAmt(Number(e.amount)) || !["held", "confirmed"].includes(e.status) || !db.donors.some(d => d.id === e.donorId) || seen.has(e.id)) iss.push(t("accEntry", e.id));
+      if (!validAmt(Number(e.amount)) || !["held", "mine", "confirmed"].includes(e.status) || !db.donors.some(d => d.id === e.donorId) || seen.has(e.id)) iss.push(t("accEntry", e.id));
       seen.add(e.id);
     });
     const keys = new Set();
@@ -3142,7 +3264,7 @@
     const col = view.col;
     let items = [];
     if (view.hType !== "handover") (db.pledgeLogs || []).forEach((p, i) => { if (p.colId !== col) return; items.push({ k: "p", key: pkey(p, i), id: p.id, batch: p.batch, name: (db.donors.find(x => x.id === p.donorId) || {}).name || p.donorName || t("removedTag"), amount: Number(p.amount || 0), at: p.at, ms: atMs(p.at), seq: i, by: p.by }); });
-    if (view.hType !== "pledge") (db.entries || []).filter(e => e.colId === col).forEach((e, i) => items.push({ k: "h", key: "h:" + e.id, id: e.id, batch: e.batch, name: (db.donors.find(x => x.id === e.donorId) || {}).name || t("removedTag"), amount: Number(e.amount || 0), at: e.at, ms: atMs(e.at), seq: 1e6 + i, held: e.status === "held", note: e.note }));
+    if (view.hType !== "pledge") (db.entries || []).filter(e => e.colId === col).forEach((e, i) => items.push({ k: "h", key: "h:" + e.id, id: e.id, batch: e.batch, name: (db.donors.find(x => x.id === e.donorId) || {}).name || t("removedTag"), amount: Number(e.amount || 0), at: e.at, ms: atMs(e.at), seq: 1e6 + i, held: e.status !== "confirmed", st: e.status, note: e.note }));
     items.sort((a, b) => (b.ms - a.ms) || (b.seq - a.seq));
     const all = items.slice();
     const deletable = all.filter(x => !x.held);
@@ -3176,7 +3298,7 @@
             run: () => {
               const ks = new Set(keys);
               db.pledgeLogs = (db.pledgeLogs || []).filter((pl, gi) => !ks.has(pkey(pl, gi)));
-              db.entries = (db.entries || []).filter(e => !(ks.has("h:" + e.id) && e.status !== "held"));
+              db.entries = (db.entries || []).filter(e => !(ks.has("h:" + e.id) && e.status === "confirmed"));
               view.hSel = {}; view.hClear = false; view.hN = 100;
             }
           });
@@ -3197,7 +3319,7 @@
         h("div", { class: "mut num" }, (view.hBy === "batch" ? it.at : String(it.at || "").split("·")[1] || it.at || "") + (it.by ? " · " + it.by : "") + (it.note ? " · " + it.note : ""))),
       h("div", { style: "text-align:right" },
         h("div", { class: "num" }, h("b", null, fmt(it.amount))),
-        h("span", { class: "pill " + (it.k === "p" ? "ok" : (it.held ? "am" : "ok")) }, it.k === "p" ? t("histPledgeWord").replace(/^/, "") : (it.held ? t("withLeader") : t("handedToAdmin")))));
+        h("span", { class: "pill " + (it.k === "p" ? "ok" : (it.st === "mine" ? "am" : "ok")) }, it.k === "p" ? t("histPledgeWord").replace(/^/, "") : (it.st === "mine" ? t("withLeader") : it.st === "held" ? t("sentPendingPill") : t("handedToAdmin")))));
     const sums = list => {
       const p = list.filter(x => x.k === "p").reduce((a, x) => a + x.amount, 0), hd = list.filter(x => x.k === "h").reduce((a, x) => a + x.amount, 0);
       return h("div", { class: "mut num" }, [p || view.hType !== "handover" ? t("histPledgeSum") + " " + fmt(p) : "", hd || view.hType !== "pledge" ? t("histHandoverSum") + " " + fmt(hd) : ""].filter(Boolean).join(" · "));
@@ -3252,7 +3374,7 @@
     const out = [langBar(pageBox), top, collTabs(t("selectCol")), nav];
 
     if (view.oSec === "dash") {
-      const totalHeldAll = (db.entries || []).filter(e => e.status === "held" && e.colId === view.col).reduce((a, e) => a + e.amount, 0);
+      const totalHeldAll = (db.entries || []).filter(e => isHeldSt(e) && e.colId === view.col).reduce((a, e) => a + e.amount, 0);
       out.push(accountsCard());
       out.push(loginsCard());
       { const rc = reqCard(null); if (rc) out.push(rc); }
@@ -3303,31 +3425,50 @@
       );
     }
     else if (view.oSec === "cash") {
-      const hb = db.batches.filter(b => heldB(b) > 0);
+      const sentE = b => db.entries.filter(x => x.batch === b && x.colId === view.col && x.status === "held");
+      const hb = db.batches.filter(b => sentE(b).length > 0);
       const ho = h("div", { class: "card" },
         h("h2", null, t("cashWithLeadersTitle")),
         h("p", { class: "sub" }, t("cashWithLeadersSub"))
       );
       if (!hb.length) ho.append(h("div", { class: "mut" }, t("noPendingHandover")));
       hb.forEach(b => {
-        const es = db.entries.filter(x => x.batch === b && x.colId === view.col && x.status === "held"), tot = heldB(b), ld = db.leaders.find(x => x.batch === b);
+        const es = sentE(b), tot = sum(es, "amount"), ld = db.leaders.find(x => x.batch === b);
         const confirmE = list => ask({
           title: t("confirmHandoverTitle"),
           lines: [...list.map(en => (db.donors.find(x => x.id === en.donorId) || { name: "?" }).name + " · " + fmt(en.amount)), t("confirmHandoverLine", fmt(sum(list, "amount")), b)],
           needPw: false, retry: true,
           run: () => {
+            const at = nowStamp();
             list.forEach(en => {
               const curEntry = (db.entries || []).find(x => x.id === en.id);
               if (!curEntry || curEntry.status !== "held") return;
               const d = db.donors.find(x => x.id === curEntry.donorId);
-              if (d) setC(d, O(d), R(d) + Number(curEntry.amount || 0));
-              curEntry.status = "confirmed";
+              if (d) withCol(curEntry.colId, () => setC(d, O(d), R(d) + Number(curEntry.amount || 0)));
+              curEntry.status = "confirmed"; curEntry.confirmedAt = at;
             });
           }
         });
-        ho.append(h("div", { class: "batch" }, h("div", { class: "row" }, h("b", null, t("batch") + " " + b + (ld ? " · " + ld.username : "")), h("span", { class: "pill am num" }, fmt(tot))),
-          ...es.map(en => entryRow(en, h("button", { class: "sec sm", on: { click: () => confirmE([en]) } }, t("receivedBtn")))),
-          es.length > 1 && h("button", { class: "sm", on: { click: () => confirmE(es) } }, t("allBatchReceivedBtn", fmt(tot)))));
+        const returnE = list => ask({
+          title: t("confirmReturn"),
+          lines: [...list.map(en => (db.donors.find(x => x.id === en.donorId) || { name: "?" }).name + " · " + fmt(en.amount)), t("sendTotalLine") + ": " + fmt(sum(list, "amount"))],
+          needPw: false, retry: true,
+          run: () => { list.forEach(en => { const c = (db.entries || []).find(x => x.id === en.id); if (c && c.status === "held") { c.status = "mine"; delete c.sentAt; delete c.sendId; } }); }
+        });
+        // group by send (old records without sendId form one group)
+        const groups = new Map();
+        es.forEach(en => { const k = en.sendId || "old"; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(en); });
+        const bx = h("div", { class: "batch" }, h("div", { class: "row" }, h("b", null, t("batch") + " " + b + (ld ? " · " + ld.username : "")), h("span", { class: "pill am num" }, fmt(tot))));
+        groups.forEach(list => {
+          const gt = sum(list, "amount"), when = list[0].sentAt || list[0].at;
+          bx.append(h("div", { style: "border-top:1px dashed var(--line);margin-top:8px;padding-top:8px;display:grid;gap:6px" },
+            h("div", { class: "row" }, h("span", { class: "mut num" }, "📤 " + t("sentAtLine") + (when || "")), h("b", { class: "num" }, fmt(gt))),
+            ...list.map(en => entryRow(en, h("button", { class: "sec sm", on: { click: () => confirmE([en]) } }, t("receivedBtn")))),
+            h("div", { class: "row", style: "justify-content:flex-start" },
+              h("button", { class: "sm", on: { click: () => confirmE(list) } }, t("allBatchReceivedBtn", fmt(gt))),
+              h("button", { class: "sec sm", on: { click: () => returnE(list) } }, t("returnToLeaderBtn")))));
+        });
+        ho.append(bx);
       });
       out.push(ho);
     }
